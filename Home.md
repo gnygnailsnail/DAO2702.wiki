@@ -12,3 +12,5 @@ Welcome to the DAO2702 wiki!
 <img width="781" alt="Screenshot 2023-08-21 at 12 05 15 AM" src="https://github.com/gnygnailsnail/DAO2702/assets/142721705/89259123-9056-4ad5-916a-b252672511d9">
 
 <img width="910" alt="Screenshot 2023-08-21 at 12 08 21 AM" src="https://github.com/gnygnailsnail/DAO2702/assets/142721705/9845bfd3-a140-4bfb-8256-ee9b3f56d65a">
+![IMG_7C9761A7154D-1](https://github.com/gnygnailsnail/DAO2702/assets/142721705/b222982d-fcf5-4839-8fd3-e78aa828165d)
+
